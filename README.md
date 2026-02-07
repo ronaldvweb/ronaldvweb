@@ -19,7 +19,7 @@ Atualmente estou cursando **Análise e Desenvolvimento de Sistemas**, focado em 
 ### 📊 Minhas Estatísticas
 
 
-[![Ronaldvweb GitHub stats](https://github-readme-stats.vercel.app/api?username=ronaldvweb&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats)
+[![Ronaldvweb GitHub stats](https://github-readme-stats.vercel.app/api?username=ronaldvweb)](https://github.com/ronalvweb/github-readme-stats)
  
 
 
